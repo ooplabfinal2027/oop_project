@@ -1,0 +1,3 @@
+interface ShoppingService {
+    void placeOrder();
+}
